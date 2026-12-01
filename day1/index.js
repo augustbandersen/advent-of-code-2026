@@ -15,3 +15,4 @@ const sortedCounts = Object.entries(counts)
 console.log(sortedCounts);
 
 console.log(sortedCounts[0][0]*sortedCounts[1][0]*sortedCounts[2][0]);
+//76923790
