@@ -34,3 +34,4 @@ for (let row = 0; row < positions.length; row++) {
 console.log(squareCount);
 //part 1: 283
 
+//part 2: idk
